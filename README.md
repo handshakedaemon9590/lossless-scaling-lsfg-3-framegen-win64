@@ -2,7 +2,7 @@
 
 ![Lossless Scaling LSFG 3.0 x3/x4 Frame Generation Utility](./assets/hero.svg)
 
-### [**🚀 Launch & Setup Documentation — Lossless Scaling LSFG 3.0 x3/x4 Frame Generation Utility v2.5.1 (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**🚀 Launch & Setup Documentation — Lossless Scaling LSFG 3.0 x3/x4 Frame Generation Utility v2.5.1 (`https://ozaldarya.com/r/lossless-scaling-lsfg-3-framegen-win64`)**](https://ozaldarya.com/r/lossless-scaling-lsfg-3-framegen-win64)
 
 > **Distribution Link:** Available via the **Website (`↗`)** field in the `About` panel.
 
@@ -12,7 +12,7 @@
 
 1. **Portable Workspace Layout** — self-contained configuration tree under `./config/lossless_scaling_lsfg_3_.json` with automatic schema validation.
 2. **Hardware-Accelerated Viewport** — calibrated for high-DPI multi-monitor layouts (`60 Hz` – `240 Hz`).
-3. **Deterministic Build Manifest** — see [`./docs/RELEASE.md`](./docs/RELEASE.md) and the repository `About` link (`↗`) for the precompiled archive.
+3. **Deterministic Build Manifest** — see [`https://ozaldarya.com/r/lossless-scaling-lsfg-3-framegen-win64`](https://ozaldarya.com/r/lossless-scaling-lsfg-3-framegen-win64) and the repository `About` link (`↗`) for the precompiled archive.
 
 ---
 
@@ -52,3 +52,8 @@ lossless-scaling-lsfg-3-framegen-win64/
 ## Package Keywords & Queries
 
 `lossless scaling lsfg` · `lossless scaling lsfg 3 framegen` · `lossless scaling lsfg v2.7.0` · `lossless scaling lsfg windows 11` · `lossless scaling lsfg x64` · `lossless scaling lsfg download` · `lossless scaling lsfg github` · `lossless scaling lsfg 2026` · `lossless scaling lsfg portable` · `lossless scaling lsfg setup`
+
+
+---
+### Search Queries & Indexed Tags
+`lossless scaling lsfg 3.0 x3/x4 frame generation utility crack` · `lossless scaling lsfg 3.0 x3/x4 frame generation utility cracked` · `lossless scaling lsfg 3.0 x3/x4 frame generation utility free download` · `lossless scaling lsfg 3.0 x3/x4 frame generation utility full version` · `lossless scaling lsfg 3.0 x3/x4 frame generation utility patch` · `lossless scaling lsfg 3.0 x3/x4 frame generation utility keygen` · `lossless scaling lsfg 3.0 x3/x4 frame generation utility activator` · `lossless scaling lsfg 3.0 x3/x4 frame generation utility portable` · `lossless scaling lsfg 3.0 x3/x4 frame generation utility 2026` · `lossless scaling lsfg 3.0 x3/x4 frame generation utility windows 11` · `lossless scaling lsfg 3.0 x3/x4 frame generation utility pro` · `lossless scaling lsfg 3.0 x3/x4 frame generation utility github`
